@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+pillow
+nltk
+tensorflow
+streamlit
+tqdm
+scikit-learn
+torch
+transformers
